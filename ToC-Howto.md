@@ -1,3 +1,9 @@
+Table of Contents
+=================
+
+* [](#手动)
+* [](#自动)
+
 介绍几种方式...
 
 # 手动
@@ -14,6 +20,21 @@
 # remote file as input 
 ./gh-md-toc https://github.com/ekalinin/envirius/blob/master/README.md
 ```
+
+比如当前文档的ToC生成：
+
+```
+(base) LuckinJohn💫 ➜  ~ git:(master) ✗ mdtoc https://github.com/fujohnwang/mdtips/wiki/ToC-Howto
+
+Table of Contents
+=================
+
+* [](#手动)
+* [](#自动)
+
+<!-- Created by https://github.com/ekalinin/github-markdown-toc -->
+```
+
 
 还有一种更直观，如果你用vscode来编写markdown，那么， 可以直接使用[Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)插件的`Markdown: Create Table of Contents`命令，使用快捷键(Ctrl/CMD-Shift-P)打开命令面板选择执行就可以了。
 
