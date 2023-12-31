@@ -6,6 +6,10 @@ Table of Contents
 
 介绍几种方式...
 
+> NOTE
+> 
+> ToC是Table of Contents的缩写，即内容目录。
+
 # 手动
 
 其实ToC就是Markdown里的List加上文档内的引用作为链接， ToC不多的情况下，可以手动搞搞
