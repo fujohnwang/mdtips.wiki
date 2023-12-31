@@ -6,7 +6,7 @@ Table of Contents
 
 介绍几种方式...
 
-> NOTE
+> 🔔 NOTE
 > 
 > ToC是Table of Contents的缩写，即内容目录。
 
